@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:55:46.338Z",
+  "generatedAt": "2026-11-29T13:17:36.045Z",
   "source": "UptimeRobot, каждые 5 минут (ADR 0014)",
   "slo": {
     "target": 0.995,
@@ -11,27 +11,27 @@
     ]
   },
   "overall": {
-    "total": 9417,
-    "good": 9417,
+    "total": 9893,
+    "good": 9893,
     "availability": 1,
     "p50": 82,
-    "p95": 303
+    "p95": 292
   },
   "budget": {
-    "allowedErrors": 47.08500000000004,
+    "allowedErrors": 49.465000000000046,
     "errors": 0,
     "remaining": 1
   },
   "speed": {
     "target": 0.95,
     "latencyMs": 1000,
-    "total": 9417,
-    "fast": 9280,
-    "share": 0.9854518424126579,
+    "total": 9893,
+    "fast": 9756,
+    "share": 0.9861518245223896,
     "budget": {
-      "allowedErrors": 470.8500000000004,
+      "allowedErrors": 494.65000000000043,
       "errors": 137,
-      "remaining": 0.7090368482531595
+      "remaining": 0.7230364904477916
     }
   },
   "burn": {
@@ -56,15 +56,15 @@
       "targets": [
         {
           "target": "/ru",
-          "checks": 218
+          "checks": 232
         },
         {
           "target": "/kk",
-          "checks": 217
+          "checks": 231
         },
         {
           "target": "/api/health/ready",
-          "checks": 210
+          "checks": 231
         }
       ],
       "firing": true
@@ -89,15 +89,15 @@
   },
   "byTarget": {
     "/ru": {
-      "total": 4706,
-      "good": 4706,
+      "total": 4945,
+      "good": 4945,
       "availability": 1,
       "p50": 83,
-      "p95": 290,
+      "p95": 284,
       "slo": true,
-      "lastDay": 218,
+      "lastDay": 232,
       "last": {
-        "t": "2026-11-28T12:54:00.000Z",
+        "t": "2026-11-29T13:17:00.000Z",
         "target": "/ru",
         "status": 200,
         "ms": 83,
@@ -105,34 +105,34 @@
       }
     },
     "/kk": {
-      "total": 4711,
-      "good": 4711,
+      "total": 4948,
+      "good": 4948,
       "availability": 1,
       "p50": 81,
-      "p95": 334,
+      "p95": 319,
       "slo": true,
-      "lastDay": 217,
+      "lastDay": 231,
       "last": {
-        "t": "2026-11-28T12:55:00.000Z",
+        "t": "2026-11-29T13:12:00.000Z",
         "target": "/kk",
         "status": 200,
-        "ms": 64,
+        "ms": 79,
         "source": "uptimerobot"
       }
     },
     "/api/health/ready": {
-      "total": 4706,
-      "good": 4677,
-      "availability": 0.9938376540586485,
-      "p50": 414,
+      "total": 4944,
+      "good": 4915,
+      "availability": 0.9941343042071198,
+      "p50": 407,
       "p95": 1844,
       "slo": false,
-      "lastDay": 210,
+      "lastDay": 231,
       "last": {
-        "t": "2026-11-28T12:55:00.000Z",
+        "t": "2026-11-29T13:16:00.000Z",
         "target": "/api/health/ready",
         "status": 200,
-        "ms": 623,
+        "ms": 1025,
         "source": "uptimerobot"
       }
     }
