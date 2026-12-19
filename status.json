@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:29:45.656Z",
+  "generatedAt": "2026-12-19T09:59:11.147Z",
   "source": "UptimeRobot, каждые 5 минут (ADR 0014)",
   "slo": {
     "target": 0.995,
@@ -11,27 +11,27 @@
     ]
   },
   "overall": {
-    "total": 13630,
-    "good": 13630,
+    "total": 13781,
+    "good": 13781,
     "availability": 1,
     "p50": 81,
-    "p95": 224
+    "p95": 227
   },
   "budget": {
-    "allowedErrors": 68.15000000000006,
+    "allowedErrors": 68.90500000000006,
     "errors": 0,
     "remaining": 1
   },
   "speed": {
     "target": 0.95,
     "latencyMs": 1000,
-    "total": 13630,
-    "fast": 13516,
-    "share": 0.9916360968451944,
+    "total": 13781,
+    "fast": 13648,
+    "share": 0.9903490312749438,
     "budget": {
-      "allowedErrors": 681.5000000000006,
-      "errors": 114,
-      "remaining": 0.8327219369038886
+      "allowedErrors": 689.0500000000006,
+      "errors": 133,
+      "remaining": 0.8069806254988754
     }
   },
   "burn": {
@@ -76,50 +76,50 @@
   },
   "byTarget": {
     "/ru": {
-      "total": 6826,
-      "good": 6826,
+      "total": 6901,
+      "good": 6901,
       "availability": 1,
       "p50": 81,
-      "p95": 217,
+      "p95": 227,
       "slo": true,
-      "lastDay": 277,
+      "lastDay": 283,
       "last": {
-        "t": "2026-12-18T10:28:00.000Z",
+        "t": "2026-12-19T09:57:00.000Z",
         "target": "/ru",
         "status": 200,
-        "ms": 63,
+        "ms": 86,
         "source": "uptimerobot"
       }
     },
     "/kk": {
-      "total": 6804,
-      "good": 6804,
+      "total": 6880,
+      "good": 6880,
       "availability": 1,
       "p50": 81,
-      "p95": 226,
+      "p95": 227,
       "slo": true,
-      "lastDay": 272,
+      "lastDay": 283,
       "last": {
-        "t": "2026-12-18T10:26:00.000Z",
+        "t": "2026-12-19T09:54:00.000Z",
         "target": "/kk",
         "status": 200,
-        "ms": 2101,
+        "ms": 74,
         "source": "uptimerobot"
       }
     },
     "/api/health/ready": {
-      "total": 6801,
-      "good": 6799,
-      "availability": 0.9997059255991766,
-      "p50": 381,
-      "p95": 1846,
+      "total": 6877,
+      "good": 6875,
+      "availability": 0.9997091755125782,
+      "p50": 380,
+      "p95": 1894,
       "slo": false,
-      "lastDay": 275,
+      "lastDay": 283,
       "last": {
-        "t": "2026-12-18T10:24:00.000Z",
+        "t": "2026-12-19T09:57:00.000Z",
         "target": "/api/health/ready",
         "status": 200,
-        "ms": 2134,
+        "ms": 197,
         "source": "uptimerobot"
       }
     }
